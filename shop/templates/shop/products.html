@@ -1,0 +1,236 @@
+{% extends "shop/base.html" %}
+{% load static %}
+{% block title %}Products | SwiftCart{% endblock %}
+
+{% block content %}
+<section id="product-banner">
+    <div class="banner-content">
+        <h1>Discover Our Latest Collection</h1>
+    </div>
+</section>
+
+<section id="products" class="section-p1 container my-5">
+    <h2 class="text-center mb-4">Featured Products</h2>
+    <p class="text-center">All Collection With New Modern Products</p>
+    <hr class="mb-5" />
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/img1.jpg' %}" class="card-img-top" alt="Minimalist Mesh Watch" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Minimalist Mesh Watch</h5>
+                    <p class="card-text">Sleek stainless steel mesh strap case for a modern, elegant look. Precision movement ensures timekeeping for any occasion.</p>
+                    <p class="fw-bold">₹1,299</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/img2.jpg' %}" class="card-img-top" alt="Eco-Friendly Plant Pot" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Eco-Friendly Plant Pot</h5>
+                    <p class="card-text">Made from biodegradable materials, stylish plant pot is perfect for indoor gardening while being kind to the environment.</p>
+                    <p class="fw-bold">₹899</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/img3.jpg' %}" class="card-img-top" alt="Premium Fabric Sofa" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Premium Fabric Sofa</h5>
+                    <p class="card-text">Comfortable and stylish sofa made with soft, durable fabric and plush cushioning. Perfect for modern living rooms and cozy evenings.</p>
+                    <p class="fw-bold">₹25,499</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/s3.webp' %}" class="card-img-top" alt="Lego Batman Boys' Bat Signal T-Shirt Black" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Lego Batman Boys' T-Shirt Black</h5>
+                    <p class="card-text">Show your love for the Dark Knight with this officially licensed Lego Batman Boys' Bat Signal T-Shirt, perfect for fans of all ages.</p>
+                    <p class="fw-bold">₹2,499</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/pic12.jpg' %}" class="card-img-top" alt="Nike Air Max 270 Sneakers" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Nike Air Max 270 Sneakers</h5>
+                    <p class="card-text">Breathable mesh upper, large Air unit cushioning, and a sleek design for all-day comfort.</p>
+                    <p class="fw-bold">₹13,999</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/img4.jpg' %}" class="card-img-top" alt="Wireless Over-Ear Headset" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Wireless Over-Ear Headset</h5>
+                    <p class="card-text">Enjoy crystal-clear audio with deep bass and noise isolation. Long battery life for uninterrupted music and calls.</p>
+                    <p class="fw-bold">₹3,499</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/img5.jpg' %}" class="card-img-top" alt="Ergonomic School Bag" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Ergonomic School Bag</h5>
+                    <p class="card-text">Lightweight yet spacious, this school bag features straps for comfort and multiple compartments for easy organization.</p>
+                    <p class="fw-bold">₹1,299</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/img6.jpg' %}" class="card-img-top" alt="LED Digital Watch" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">LED Digital Watch</h5>
+                    <p class="card-text">Modern LED display with waterproof design, perfect for casual and sports wear. Long-lasting battery and multiple time functions.</p>
+                    <p class="fw-bold">₹1,199</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/pic13.jpg' %}" class="card-img-top" alt="Women's Casual Summer Outfit" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Women's Casual Summer Outfit</h5>
+                    <p class="card-text">Lightweight cotton top and matching trousers for relaxed summer style and comfort.</p>
+                    <p class="fw-bold">₹2,599</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/img7.jpg' %}" class="card-img-top" alt="Travel Trolley Bag" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Travel Trolley Bag</h5>
+                    <p class="card-text">Durable, lightweight trolley bag with smooth-rolling wheels and a spacious interior, ideal for domestic and international travel.</p>
+                    <p class="fw-bold">₹4,599</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/img8.jpg' %}" class="card-img-top" alt="Professional DSLR Camera" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Professional DSLR Camera</h5>
+                    <p class="card-text">Capture stunning, high-resolution images with advanced autofocus, 4K video recording, and interchangeable lenses.</p>
+                    <p class="fw-bold">₹95,999</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/img9.jpg' %}" class="card-img-top" alt="High-Performance Laptop" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">High-Performance Laptop</h5>
+                    <p class="card-text">Powerful laptop with latest-generation processor, high-speed SSD, and long battery life for work, gaming, and entertainment.</p>
+                    <p class="fw-bold">₹65,999</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/img10.jpg' %}" class="card-img-top" alt="Elegant Earrings" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Elegant Earrings</h5>
+                    <p class="card-text">Stylish and lightweight earrings with a versatile design that complements any outfit. Ideal for casual wear or as a thoughtful gift.</p>
+                    <p class="fw-bold">₹2,049</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/img11.jpg' %}" class="card-img-top" alt="Ultra-Comfy Recliner Sofa" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Ultra-Comfy Recliner Sofa</h5>
+                    <p class="card-text">Plush cushions and a reclining design for maximum comfort. Ideal for relaxing, reading, or watching TV in style.</p>
+                    <p class="fw-bold">₹32,999</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/pic11.jpg' %}" class="card-img-top" alt="Dell XPS 15 (i9, 32GB RAM)" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Dell XPS 15 (i9, 32GB RAM)</h5>
+                    <p class="card-text">Intel i9, 32GB RAM, and RTX graphics for top performance. Stunning 4K OLED display with vibrant colors.</p>
+                    <p class="fw-bold">₹2,25,000</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/img.jpg' %}" class="card-img-top" alt="True Wireless Earbuds" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">True Wireless Earbuds</h5>
+                    <p class="card-text">Compact, lightweight earbuds with noise cancellation and immersive sound. Up to 20 hours battery life with charging case.</p>
+                    <p class="fw-bold">₹2,499</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/s5.webp' %}" class="card-img-top" alt="Harry Potter™ Gryffindor Scarf - Red" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Harry Potter™ Gryffindor Scarf</h5>
+                    <p class="card-text">Show your Gryffindor pride with this official Harry Potter Gryffindor Scarf, featuring the iconic red and gold colors and crafted for comfort and style.</p>
+                    <p class="fw-bold">₹2,499</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static 'Images/s7.jpg' %}" class="card-img-top" alt="Gojo Satoru Decorative Painting Canvas Wall" loading="lazy" />
+                <div class="card-body">
+                    <h5 class="card-title">Gojo Satoru Painting Canvas Wall</h5>
+                    <p class="card-text">Elevate your room's style with this striking Jujutsu Kaisen Gojo Satoru Decorative Painting.</p>
+                    <p class="fw-bold">₹2,499</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+{% endblock %}

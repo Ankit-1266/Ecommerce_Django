@@ -1,0 +1,407 @@
+{% extends 'shop/base.html' %}
+{% load static %}
+{% block title %}Home | SwiftCart{% endblock %}
+
+{% block content %}
+<section id="hero">
+    <h4>Trade-in-offer</h4>
+    <h2>Super value deals</h2>
+    <h1>On all products</h1>
+    <p>Save more with coupons &amp; up to 70% off!</p>
+    <a href="{% url 'products' %}"><button><i class="fas fa-shopping-cart"></i>Shop Now</button></a>
+</section>
+
+<section id="feature" class="section-p1">
+    <div class="fe-box">
+        <img src="{% static 'Images/f1.png' %}" alt="">
+        <h6>Free Shipping</h6>
+    </div>
+    <div class="fe-box">
+        <img src="{% static 'Images/f2.jpg' %}" alt="">
+        <h6>Online Order</h6>
+    </div>
+    <div class="fe-box">
+        <img src="{% static 'Images/f3.jpg' %}" alt="">
+        <h6>Save Money</h6>
+    </div>
+    <div class="fe-box">
+        <img src="{% static 'Images/f4.jpg' %}" alt="">
+        <h6>Promotions</h6>
+    </div>
+    <div class="fe-box">
+        <img src="{% static 'Images/f5.jpg' %}" alt="">
+        <h6>Happy Sale</h6>
+    </div>
+    <div class="fe-box">
+        <img src="{% static 'Images/f6.jpg' %}" alt="">
+        <h6>Support</h6>
+    </div>
+</section>
+
+<section id="featured-products" class="section-p1 container my-5">
+    <h2 class="text-center mb-4">Featured Products</h2>
+    <p class="text-center">Summer Collection New Modern Products</p>
+    <hr class="mb-5">
+
+    <div class="row g-4 mt-5">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/pic.jpg' %}" class="card-img-top" alt="Apple iPhone 15 Pro Max" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Apple iPhone 15 Pro Max</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-half-stroke" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">A17 Pro chip, 6.7-inch Super display, and pro-grade triple cameras in a titanium body.
+                    </p>
+                    <p class="fw-bold">₹1,49,900</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/pic11.jpg' %}" class="card-img-top" alt="Dell XPS 15 Laptop" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Dell XPS 15 (i9, 32GB RAM)</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);;"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);;"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);;"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);;"></i>
+                        <i class="fa fa-star-half-alt" style="color: rgb(243, 181, 25);;"></i>
+                    </div>
+                    <p class="card-text">Intel i9, 32GB RAM, RTX graphics, and a stunning 4K OLED display.
+                    </p>
+                    <p class="fw-bold">₹2,25,000</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/pic12.jpg' %}" class="card-img-top" alt="Nike Air Max 270 Sneakers" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Nike Air Max 270 Sneakers</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Breathable mesh upper, large Air unit cushioning, and a sleek design for all-day comfort.
+                    </p>
+                    <p class="fw-bold">₹12,999</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/pic13.jpg' %}" class="card-img-top" alt="Women's Casual Summer Outfit" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Women's Casual Summer Outfit</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-o" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Lightweight cotton top and matching trousers for relaxed summer style and comfort.
+                    </p>
+                    <p class="fw-bold">₹2,499</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/img8.jpg' %}" class="card-img-top" alt="Professional DSLR Camera" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Professional DSLR Camera</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-half-stroke" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Capture high-res images with autofocus, 4K video, and interchangeable lenses.
+                    </p>
+                    <p class="fw-bold">₹95,999</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/img9.jpg' %}" class="card-img-top" alt="High-Performance Laptop" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">High-Performance Laptop</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-o" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Powerful laptop with fast SSD, latest processor, and long battery life.
+                    </p>
+                    <p class="fw-bold">₹65,999</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/img10.jpg' %}" class="card-img-top" alt="Elegant Earrings" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Elegant Silver-Plated Earrings</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-half-stroke" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-o" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Stylish, lightweight earrings perfect for any outfit or occasion.
+                    </p>
+                    <p class="fw-bold">₹2,049</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/img11.jpg' %}" class="card-img-top" alt="Ultra-Comfy Recliner Sofa" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Ultra-Comfy Recliner Sofa</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-half-stroke" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Plush reclining sofa for maximum comfort and relaxation.
+                    </p>
+                    <p class="fw-bold">₹32,999</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="banner" class="section-m1">
+    <img src="{% static 'Images/banner.png' %}" alt="Banner" class="banner-img">
+    <button class="normal">Explore More</button>
+</section>
+
+<section id="new-arrivals" class="section-p1 container my-5">
+    <h2 class="text-center mb-4">New Arrivals</h2>
+    <p class="text-center">Summer Collection New Modern Design</p>
+
+    <hr class="mb-5">
+
+    <div class="row g-4 mt-5">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/s1.webp' %}" class="card-img-top" alt="Naruto Uchiha Itachi Action Figure" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Naruto Uchiha Itachi Action Figure</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-half-stroke" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">RVM Toys Anime Naruto Uchiha Itachi Action Figure 28 cm with Crow Collectible Desk Toy.</p>
+                    <p class="fw-bold">₹1,871</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/s2.webp' %}" class="card-img-top" alt="Marvel Avengers Metal Keychain" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Marvel Avengers Metal Keychain</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-half-alt" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Marvel's Avengers Metal Keychain 3pc Set Hammer, Shield, Gauntlet Key Chain.</p>
+                    <p class="fw-bold">₹1,500</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/s3.webp' %}" class="card-img-top" alt="Lego Batman Boys' Bat Signal T-Shirt Black" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Lego Batman Boys' Bat Signal T-Shirt Black</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Show your love for the Dark Knight with this official Lego Batman Boys' Bat Signal T-Shirt.</p>
+                    <p class="fw-bold">₹3,999</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/s4.webp' %}" class="card-img-top" alt="Marvel's Deadpool Desktop Watch" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Marvel's Deadpool Desktop Watch</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-o" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Add some anti-hero style to your desk with this Deadpool Desktop Watch.</p>
+                    <p class="fw-bold">₹1,499</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/s5.webp' %}" class="card-img-top" alt="Harry Potter™ Gryffindor Scarf - Red " loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Harry Potter™ Gryffindor Scarf - Red</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-half-stroke" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Show your Gryffindor pride with this official Harry Potter Gryffindor Scarf.</p>
+                    <p class="fw-bold">₹3,199</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/s7.jpg' %}" class="card-img-top" alt="Jujustsu kaisen gojo Painting" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Gojo Satoru Decorative Painting Canvas Wall</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-o" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Elevate your room's style with this striking Jujutsu Kaisen Gojo Satoru Decorative Painting.</p>
+                    <p class="fw-bold">₹2,999</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/s6.jpg' %}" class="card-img-top" alt="Caribbean Pirate Sword & Accessory Kit" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Caribbean Pirate Sword & Accessory Kit</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-half-stroke" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-o" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Prepare for adventure with this Caribbean Pirate Sword & Accessory Kit.</p>
+                    <p class="fw-bold">₹2,049</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card h-100 product-card">
+                <img src="{% static 'Images/s8.webp' %}" class="card-img-top" alt="Game of Thrones Dragon Jewelry Set" loading="lazy">
+                <div class="card-body">
+                    <h5 class="card-title">Game of Thrones Dragon Jewelry Set</h5>
+                    <div class="star">
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star" style="color: rgb(243, 181, 25);"></i>
+                        <i class="fa fa-star-half-stroke" style="color: rgb(243, 181, 25);"></i>
+                    </div>
+                    <p class="card-text">Unleash your inner Targaryen with this Game of Thrones Dragon Jewelry Set.</p>
+                    <p class="fw-bold">₹2,999</p>
+                    <a href="{% url 'cart' %}" class="btn btn-dark w-100"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="sm-banner" class="section-p1">
+    <div class="banner-box">
+        <h4>cray deals</h4>
+        <h2>buy 1 get 1 free</h2>
+        <span>The best classic dress is on sale at SwiftCart</span>
+        <button class="white">Let More</button>
+    </div>
+    <div class="banner-box banner-box2">
+        <h4>Spring/Summer</h4>
+        <h2>upcoming seasons</h2>
+        <span>The best classic dress is on sale at SwiftCart</span>
+        <button class="white">Collection</button>
+    </div>
+</section>
+
+<section id="banner3" class="section-p1">
+    <div class="banner-box">
+        <h2>SEASONAL SALE</h2>
+        <h3>Summer Collection -50% OFF</h3>
+    </div>
+    <div class="banner-box banner-box2">
+        <h2>WINTER WEAR</h2>
+        <h3>Winter Collection 2022</h3>
+    </div>
+    <div class="banner-box banner-box3">
+        <h2>SPECIAL SALE</h2>
+        <h3>New Trendy Clothes</h3>
+    </div>
+</section>
+
+{% endblock content %}
